@@ -1,8 +1,5 @@
 = Test Wiki Page
 :toc:
-:toc-placement: macro
-
-toc::[]
 
 == Subsection 1
 
