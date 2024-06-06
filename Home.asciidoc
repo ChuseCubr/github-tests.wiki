@@ -1,5 +1,6 @@
 = G07 SemiByte PubRAMS
 :toc:
+:toclevels: 1
 
 == Project Title
 
