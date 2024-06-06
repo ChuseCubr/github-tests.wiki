@@ -394,12 +394,22 @@ The project Summary Milestone Schedule is presented below. As requirements are m
 
 The following table contains a summary budget based on the planned cost components and estimated costs required for successful completion of the project.
 
-	Summary Budget – List component project costs (Prototype)
-	Project Component		Monthly Cost
-•	Microsoft 365 Business Standard		$12.50/user per month
-•	Microsoft Azure Estimate		$98.36/month
-Total		$110.86/month or P6349.28/month
+[%header,cols=2*]
+|===
+2+|Summary Budget – List component project costs (Prototype)
 
+|*Project Component*
+|*Monthly Cost*
+
+|Microsoft 365 Business Standard
+|$12.50/user per month
+
+|Microsoft Azure Estimate
+|$98.36/month
+
+|*Total*
+|*$110.86/month or P6349.28/month*
+|===
 
 === Project Approval Requirements
 
