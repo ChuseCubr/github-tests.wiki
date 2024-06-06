@@ -227,9 +227,10 @@ Listed are the expected costs for the implementation of the project:
 * Maintenance costs of $98.36/month to host and maintain the servers running the system.
 * License costs of $12.50/user per month to maintain access to Microsoft's services.
 
-.Summary Budget - List component project costs (Prototype)
 [%header,cols=2*]
 |===
+2+|Summary Budget - List component project costs (Prototype)
+
 |Project Component
 |Monthly Cost
 
