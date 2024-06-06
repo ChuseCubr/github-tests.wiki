@@ -1,0 +1,32 @@
+= Test Wiki Page
+:toc:
+:toc-placement: macro
+
+toc::[]
+
+== Subsection 1
+
+Lorem ipsum
+
+=== Lorem ipsum
+
+.Sample Table
+[%header,cols=2*]
+|===
+|Name
+|Role
+
+|John Doe
+|Project Manager
+
+|Jane Doe
+|Team Member
+|===
+
+== Subsection II
+
+[source,c]
+----
+int main(void) { return 0; } <1>
+----
+<1> Thingy, done by <<_subsection_1>>
