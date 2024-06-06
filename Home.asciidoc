@@ -29,4 +29,4 @@ Lorem ipsum
 ----
 int main(void) { return 0; } <1>
 ----
-<1> Thingy, done by <<_subsection_1>>
+<1> Thingy, done by <<subsection-1>>
